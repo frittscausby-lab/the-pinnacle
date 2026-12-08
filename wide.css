@@ -121,3 +121,18 @@ nav.primary a { font-size: 1.3rem; }
 /* With the top banner, the sidebar scrolls with the page so the archive list runs all the way down */
 body:has(.pin-banner) #sidebar { position: static; height: auto; overflow: visible; }
 body:has(.pin-banner) #sidebar .signup-block { margin-bottom: 2.25rem; }
+
+/* ---------- Laptop screens: slimmer sidebars, wider article column ---------- */
+@media (min-width: 1101px) and (max-width: 1799px) {
+  #wrapper { grid-template-columns: clamp(240px, 18vw, 320px) minmax(0, 1fr) clamp(230px, 17vw, 300px); }
+  #main { padding-left: clamp(1.75rem, 3vw, 3rem); padding-right: clamp(1.75rem, 3vw, 3rem); }
+  #sidebar { padding-left: 1.6rem; padding-right: 1.6rem; }
+  #rail { padding-left: 1.25rem; padding-right: 1.25rem; margin-right: 0; }
+  .mini-posts a { font-size: 1.05rem; }
+  .tool-card-name { font-size: 1.15rem; }
+}
+@media (min-width: 961px) and (max-width: 1100px) {
+  #wrapper { grid-template-columns: 250px minmax(0, 1fr); }
+  #main { padding-left: 2rem; padding-right: 2rem; }
+  #sidebar { padding-left: 1.5rem; padding-right: 1.5rem; }
+}
