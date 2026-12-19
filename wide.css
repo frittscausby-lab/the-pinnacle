@@ -136,3 +136,10 @@ body:has(.pin-banner) #sidebar .signup-block { margin-bottom: 2.25rem; }
   #main { padding-left: 2rem; padding-right: 2rem; }
   #sidebar { padding-left: 1.5rem; padding-right: 1.5rem; }
 }
+
+/* Centered banner on desktop: logo above, menu centered below */
+@media (min-width: 961px) {
+  .pin-banner-inner { flex-direction: column; justify-content: center; gap: 1.1rem; padding: 1.8rem 2.5rem 1.3rem; text-align: center; }
+  .pin-brand { text-align: center; }
+  .pin-nav { justify-content: center; gap: 0.4rem 2.2rem; padding-top: 1rem; border-top: 1px solid #2a2f38; width: min(100%, 60rem); }
+}
